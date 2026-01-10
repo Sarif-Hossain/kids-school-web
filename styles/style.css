@@ -12,7 +12,41 @@
     padding: 0;
     box-sizing: border-box;
 }
+
+/* shared style */
+.skyblue-gradient{
+    background: linear-gradient(to bottom, #DEF5FF 0%, #FFFFFF 40%);
+}
+.orange-gradient{
+    background: linear-gradient(to bottom, #FFF4DC 0%, #FFFFFF 40%);
+}
+.purple-gradient{
+    background: linear-gradient(to bottom, #EEE1FF 0%, #FFFFFF 40%);
+}
+
 /* button style */
+
+.btn-skyblue{
+    color: #64C8FF;
+    font-size: 1rem;
+    font-weight: 700;
+    border: none;
+    background-color: #FFFFFF;
+}
+.btn-orange{
+    color: #F0AA00;
+    font-size: 1rem;
+    font-weight: 700;
+    border: none;
+    background-color: #FFFFFF;
+}
+.btn-purple{
+    color: #8700FF;
+    font-size: 1rem;
+    font-weight: 700;
+    border: none;
+    background-color: #FFFFFF;
+}
 
 .btn-regular{
     background-color: #000;
@@ -162,6 +196,68 @@ a:hover{
 }
 
 
+/* curriculum section style */
+.curriculum{
+    background-image: url("../assets/bg.png");
+    background-repeat: no-repeat;
+    background-size: cover;
+    min-height: 100vh;
+}
+.container-title{
+    font-size: 2.87rem;
+    font-weight: 700;
+    text-align: center;
+}
+
+.card-container{
+    padding: 40px;
+    display: flex;
+    gap: 28px;
+}
+
+.card{
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    justify-content: center;
+    align-items: center;
+    padding: 40px 30px;
+    border-radius: 18px;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
+}
+.card-description{
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+.card-title{
+    font-size: 1.53rem;
+    font-weight: 700;
+    color: #202020;
+}
+.card-text{
+    font-size: 1rem;
+    font-weight: 500;
+    color: #808080;
+}
+
+.arrow-mark{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+
+.btn-arrow{
+    color: #FFFFFF;
+    border: none;
+    background-color: #FEA301;
+    padding: 20px;
+    border-radius: 50%;
+}
 
 /* responsive style */
 @media (max-width: 992px) {
