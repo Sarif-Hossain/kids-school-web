@@ -247,7 +247,6 @@ a:hover{
 .arrow-mark{
     display: flex;
     justify-content: center;
-    align-items: center;
     gap: 10px;
 }
 
@@ -257,6 +256,103 @@ a:hover{
     background-color: #FEA301;
     padding: 20px;
     border-radius: 50%;
+}
+
+
+/* photo card section style */
+ .stories-container {
+    min-height: 100vh;
+    background:
+        linear-gradient(to top, #e9d0a5 0%, #FFFFFF 100%),
+    url("../assets/bg.png");   
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.stories-title{
+    padding: 25px 0;
+    font-size: 2.87rem;
+    font-weight: 700;
+    text-align: center;
+}
+.box-container {
+    padding: 0 40px;
+    display: grid;
+    gap: 20px;
+    grid-template-columns: 2fr 1fr 1fr;
+    grid-template-rows: 1fr 1fr;
+    grid-template-areas:
+     "a b c"
+     "a d e";
+}
+.box-a { grid-area: a; }
+.box-b { grid-area: b; }
+.box-c { grid-area: c; }
+.box-d { grid-area: d; }
+.box-e { grid-area: e; }
+
+.box-a, .box-b, .box-c, .box-d, .box-e {
+    border-radius: 16px;
+    background-color: #FFFFFF;
+    overflow: hidden;  /* ⭐ IMPORTANT */
+}
+
+.story-image img{
+    width: 100%;
+    height: auto;
+}
+
+.photo-card-description{
+    padding: 20px;
+}
+
+.photo-card-title{
+    margin-bottom: 20px;
+    font-size: 1.50rem;
+    font-weight: 700;
+}
+.story-text{
+    font-size: 0.95;
+    font-weight: 500;
+    color: #666666;
+}
+
+.view-all{
+    margin-top: 25px;
+    text-align: center;
+    padding-bottom: 20px;
+}
+
+/* footer styles */
+footer{
+    display: flex;
+    justify-content: space-around;
+    background-color: #01ACFD;
+    color: #FFFFFF;
+    padding: 30px;
+}
+.education{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    width: 300px;
+    max-width: 100%;
+}
+.footer-logo{
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+.footer-icon{
+    display: flex;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.menu-option{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
 }
 
 /* responsive style */
@@ -270,20 +366,21 @@ a:hover{
     .dropdown-menu{
         display: block;
     }
-
-
     .empowering-description,
     .empowering > div {
         flex: 1;              /* ✅ 50% / 50% */
         max-width: 50%;
     }
-
     .empowering-title {
         font-size: 2.5rem;
     }
-
-
-
+    .container-title{
+        font-size: 2.30rem;
+    }
+    .card{
+        width: 360px;
+        max-width: 100%;
+    }
 }
 
 @media (max-width: 576px) {
@@ -306,4 +403,37 @@ a:hover{
         width: 100%;
         max-width: 320px;
     }
+    .container-title{
+        font-size: 1.87rem;
+    }
+    .card-container{
+        display: grid;
+        grid-template-columns: repeat(1, 1fr);
+        padding-left: 25px;
+    }
+    .arrow-mark{
+        display: none;
+    }
+    .box-container .box-a{
+        display: none;
+    }
+    .box-container{
+        grid-template-columns: repeat(1, 1fr);
+        padding-left: 15px;
+        gap: 10px;
+    }
+    .photo-card-description{
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+        justify-content: center;
+        align-items: center;
+    }
+
+    footer{
+        flex-direction: column;
+        gap: 20px;
+    }
+
+
 }
